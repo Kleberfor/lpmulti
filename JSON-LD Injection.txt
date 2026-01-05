@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Multi Negócios Locais",
+  "description": "Consultoria especializada em resiliência comercial e sistemas de aquisição de clientes para negócios locais.",
+  "url": "https://multinegocioslocais.com.br",
+  "telephone": "+55-11-91668-2510",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Santo André",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "serviceType": ["Business Growth Strategy", "Marketing Automation", "Customer Acquisition Systems"],
+  "areaServed": "Brazil",
+  "offers": {
+    "@type": "Offer",
+    "name": "Diagnóstico Estratégico 2026",
+    "description": "Análise estratégica de presença online e potencial de escala para negócios locais."
+    "url": "https://multinegocioslocais.com.br"
+  }
+}
